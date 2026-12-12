@@ -31,3 +31,10 @@ h2 {
   color: #002e5d;
   font-family: Georgia, serif;
 }
+
+/* Style 5: positioning — keeps the header stuck at the top */
+#header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
