@@ -1,0 +1,33 @@
+/* Style 1: whole page */
+body {
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+  color: #222222;
+  margin: 0;
+}
+
+/* Style 2: header block */
+#header {
+  background-color: #002e5d;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+#header a {
+  color: #ffd966;
+}
+
+/* Style 3: content blocks */
+.content {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid #002e5d;
+}
+
+/* Style 4: headings */
+h2 {
+  color: #002e5d;
+  font-family: Georgia, serif;
+}
